@@ -46,3 +46,5 @@ Aplikasi ini dibuat untuk memenuhi tugas Ujian Akhir Semester Pemrograman Web.
 - Menguji perhitungan kembalian.
 - Menguji pengurangan stok otomatis.
 - Menguji riwayat transaksi.
+8. Informasi Pembuat
+Aplikasi ini dibuat sebagai tugas Ujian Akhir Semester mata kuliah Pemrograman Web.
