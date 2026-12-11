@@ -11,9 +11,9 @@ class Transaksi {
     // Memproses transaksi penjualan
     public function tambahTransaksi($id_barang, $jumlah, $bayar) {
 
-        if ($jumlah <= 0 || $bayar < 0) {
-            return "Jumlah atau pembayaran tidak valid!";
-        }
+        if ($id_barang <= 0 || $jumlah <= 0 || $bayar <= 0) {
+             return "Data transaksi tidak valid!";
+           }
 
         mysqli_begin_transaction($this->conn);
 
