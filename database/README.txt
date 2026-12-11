@@ -39,3 +39,10 @@ Sistem Kasir Minimarket adalah aplikasi berbasis web yang digunakan untuk mengel
 
 6. Tujuan
 Aplikasi ini dibuat untuk memenuhi tugas Ujian Akhir Semester Pemrograman Web.
+7. Pengujian Aplikasi
+- Menguji fitur tambah barang.
+- Menguji fitur edit dan hapus barang.
+- Menguji transaksi penjualan.
+- Menguji perhitungan kembalian.
+- Menguji pengurangan stok otomatis.
+- Menguji riwayat transaksi.
